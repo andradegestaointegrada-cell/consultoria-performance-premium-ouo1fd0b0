@@ -9,6 +9,8 @@ import Button from '@/components/Button.astro'
 import ServiceFaq from '@/components/ServiceFaq.astro'
 import GuiaServico from '@/components/GuiaServico.astro'
 import { GUIAS } from '@/data/guias-servicos'
+import { SERVICOS_DO_ARTIGO } from '@/data/artigos-relacionados'
+import { listarArtigos } from '@/lib/artigos'
 import Malha from '@/components/tech/Malha.astro'
 import type { NomeForma } from '@/scripts/malha/nomes'
 import { S_DATA, STEPS, STEPS_ESG, type ServiceData } from '@/data/services'
@@ -26,6 +28,8 @@ const { id, svc } = Astro.props
 const title = svc.t
 const passos = id === 'esg' ? STEPS_ESG : STEPS
 const guia = svc.guia ?? GUIAS[id]
+// Artigos do blog que apoiam este serviço (link interno no sentido serviço → artigo).
+const artigosRelacionados = (await listarArtigos()).filter((a) => (SERVICOS_DO_ARTIGO[a.id] ?? []).includes(id))
 // Há serviço cujo nome já começa por "Consultoria" (ESG): não repetir o prefixo.
 const tema = title.replace(/^Consultoria /, '')
 const consultoria = `Consultoria ${tema}`
@@ -269,6 +273,29 @@ const malha = MALHAS[id] ?? { forma: 'numero', texto: title }
           </h2>
           <ServiceFaq itens={svc.faq} />
         </Reveal>
+
+        {
+          artigosRelacionados.length > 0 && (
+            <section class="max-w-3xl mx-auto" aria-label="Artigos relacionados">
+              <h2 class="text-3xl md:text-4xl font-heading font-bold text-foreground mb-6 uppercase tracking-wide text-center">
+                Artigos relacionados
+              </h2>
+              <ul class="space-y-3">
+                {artigosRelacionados.map((a) => (
+                  <li>
+                    <a
+                      href={`/insights/${a.id}`}
+                      class="block rounded-xl border border-border bg-card p-5 transition-colors hover:border-primary"
+                    >
+                      <span class="block font-heading font-bold text-foreground">{a.data.title}</span>
+                      <span class="mt-1 block text-sm text-muted-foreground">{a.data.summary}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )
+        }
 
         <Reveal delay={300}>
           <div
