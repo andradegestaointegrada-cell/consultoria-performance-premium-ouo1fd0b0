@@ -8,6 +8,7 @@ import Reveal from '@/components/Reveal.astro'
 import Button from '@/components/Button.astro'
 import ServiceFaq from '@/components/ServiceFaq.astro'
 import GuiaServico from '@/components/GuiaServico.astro'
+import { GUIAS } from '@/data/guias-servicos'
 import Malha from '@/components/tech/Malha.astro'
 import type { NomeForma } from '@/scripts/malha/nomes'
 import { S_DATA, STEPS, STEPS_ESG, type ServiceData } from '@/data/services'
@@ -24,6 +25,7 @@ interface Props {
 const { id, svc } = Astro.props
 const title = svc.t
 const passos = id === 'esg' ? STEPS_ESG : STEPS
+const guia = svc.guia ?? GUIAS[id]
 // Há serviço cujo nome já começa por "Consultoria" (ESG): não repetir o prefixo.
 const tema = title.replace(/^Consultoria /, '')
 const consultoria = `Consultoria ${tema}`
@@ -166,7 +168,7 @@ const malha = MALHAS[id] ?? { forma: 'numero', texto: title }
           <h1
             class="text-4xl md:text-6xl xl:text-7xl font-heading font-bold text-white mb-6 uppercase tracking-wide drop-shadow-lg break-words"
           >
-            {svc.guia?.h1 ?? title}
+            {guia?.h1 ?? title}
           </h1>
           <p class="text-xl md:text-2xl text-white/90 max-w-3xl drop-shadow-md font-light leading-relaxed">
             {svc.d}
@@ -177,7 +179,7 @@ const malha = MALHAS[id] ?? { forma: 'numero', texto: title }
 
     <section class="py-24">
       <div class="container mx-auto px-4 max-w-5xl space-y-24">
-        {svc.guia && <GuiaServico guia={svc.guia} />}
+        {guia && <GuiaServico guia={guia} />}
 
         <Reveal>
           <div class="grid md:grid-cols-2 gap-12 items-center">
@@ -207,8 +209,8 @@ const malha = MALHAS[id] ?? { forma: 'numero', texto: title }
           </div>
         </Reveal>
 
-        {/* Com guia, as etapas já estão no topo: não repetir. */}
-        {!svc.guia && (
+        {/* Página enxuta (17025): as etapas já estão no bloco do topo, não repetir. */}
+        {!guia?.enxuta && (
         <Reveal delay={100}>
           <h2
             class="text-3xl md:text-4xl font-heading font-bold text-foreground mb-12 uppercase tracking-wide text-center"
@@ -236,9 +238,9 @@ const malha = MALHAS[id] ?? { forma: 'numero', texto: title }
             <Reveal delay={150}>
               <div class="pt-10 border-t border-border">
                 <h2 class="text-3xl md:text-4xl font-heading font-bold text-foreground mb-6 uppercase tracking-wide">
-                  {svc.guia ? 'Processos de Treinamento' : 'Metodologia de Implementação'}
+                  {guia?.enxuta ? 'Processos de Treinamento' : 'Metodologia de Implementação'}
                 </h2>
-                {!svc.guia && (
+                {!guia?.enxuta && (
                   <>
                     <p class="text-lg text-muted-foreground leading-relaxed mb-12">{svc.methodologyDetails}</p>
                     <h3 class="text-2xl md:text-3xl font-heading font-bold text-foreground mb-6 uppercase tracking-wide">

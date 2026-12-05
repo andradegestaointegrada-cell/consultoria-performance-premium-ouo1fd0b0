@@ -4,6 +4,7 @@ import type { Guia } from '@/data/services'
 
 export const GUIA_17025: Guia = {
   h1: 'Consultoria ISO/IEC 17025',
+  enxuta: true,
   resumo:
     'A AGI prepara laboratórios de ensaio e de calibração para a acreditação na ABNT NBR ISO/IEC 17025:2017: diagnóstico, documentos e registros técnicos, treinamento e auditoria interna. Quem concede a acreditação é a Cgcre/Inmetro, para um escopo definido. A AGI não acredita nem certifica. Atendimento em São Paulo e em todo o Brasil.',
   secoes: [

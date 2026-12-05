@@ -45,6 +45,8 @@ export interface ServiceData {
 
 export interface Guia {
   h1?: string
+  /** Sem as etapas genéricas e a metodologia da página (o próprio bloco as traz). */
+  enxuta?: boolean
   resumo: string
   secoes: {
     q: string
