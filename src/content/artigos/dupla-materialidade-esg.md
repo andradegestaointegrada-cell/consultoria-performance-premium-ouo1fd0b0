@@ -1,33 +1,87 @@
 ---
-title: "Dupla Materialidade: O Mapa Estratégico que Sua Empresa Precisa Ter"
-seo_title: "Dupla materialidade: o que é e como estruturar"
-summary: "A dupla materialidade deixou de ser exigência só europeia: bancos, investidores e grandes clientes já a pedem no Brasil. O que é e como estruturar."
+title: "Dupla materialidade: o que é, onde é exigida e como estruturar"
+seo_title: "Dupla materialidade: o que é e como estruturar na PME"
+summary: "Dupla materialidade une impacto e risco financeiro. Veja onde é exigida na UE, o que vale no Brasil e como montar a análise em uma PME."
 category: "ESG"
 image: "../../assets/blog/dupla-materialidade-esg-capa.webp"
 imageAlt: "Dupla Materialidade: O Mapa Estratégico que Sua Empresa Precisa Ter"
 published_date: 2026-10-06T12:00:00.000Z
+updated_date: 2026-12-05T17:00:00.000Z
 is_highlighted: false
 ---
-## Materialidade Simples Não Basta Mais
+Dupla materialidade é a avaliação que considera dois sentidos de relevância ao mesmo tempo. A materialidade financeira mede como temas de sustentabilidade afetam o desempenho, a posição financeira e o custo de capital da empresa. A materialidade de impacto mede como a empresa afeta pessoas e meio ambiente. A materialidade financeira pergunta o que o contexto faz com o negócio; a de impacto pergunta o que o negócio faz com o contexto.
 
-Por anos, "materialidade" no ESG significava uma coisa: quais temas ambientais, sociais e de governança afetam financeiramente a empresa. Essa é a perspectiva do investidor — útil, mas incompleta.
+## Onde a dupla materialidade é exigida de fato?
 
-A **dupla materialidade** adiciona um segundo eixo: como a empresa afeta o meio ambiente e a sociedade. É a diferença entre "o que o clima faz com o meu negócio" e "o que o meu negócio faz com o clima". A Diretiva Europeia CSRD tornou essa análise obrigatória para grandes empresas na UE, e sua rede de fornecedores e parceiros — inclusive no Brasil — já começa a ser cobrada.
+A Diretiva (UE) 2022/2464 (Diretiva de Relato de Sustentabilidade Corporativa, CSRD, na sigla em inglês) exige relato com base nas Normas Europeias de Relato de Sustentabilidade (ESRS). A Diretiva (UE) 2026/470, de 24 de fevereiro de 2026, publicada no Jornal Oficial em 26/02/2026 e em vigor em 18/03/2026, altera a CSRD. Ela limita o relato obrigatório a empresas com faturamento líquido acima de 450 milhões de euros e média de mais de 1.000 empregados no exercício.
 
-## Os Dois Eixos da Análise
+O Regulamento Delegado (UE) 2026/1563, da Comissão, de 3 de julho de 2026, simplifica as ESRS. Foi publicado no Jornal Oficial em 21/09/2026, entra em vigor em 10/11/2026 e se aplica a exercícios iniciados a partir de 1º/01/2027. Para exercícios iniciados em 2026, empresas já sujeitas podem aplicar a versão anterior ou a nova, mas devem declarar qual usaram. A versão revisada das ESRS mantém a dupla materialidade.
 
-**Materialidade de impacto:** a empresa mapeia seus efeitos reais sobre pessoas e planeta — emissões, condições de trabalho na cadeia, consumo de recursos naturais, geração de resíduos. Esses impactos são avaliados por magnitude, abrangência e irreversibilidade.
+Para o fornecedor brasileiro, o ponto relevante é o limite da cadeia de valor. Segundo o considerando 21 da Diretiva (UE) 2026/470, as normas de relato não devem especificar divulgações que exijam de empresas da cadeia de valor com até 1.000 empregados informações além das previstas em norma voluntária. A Comissão deve adotar um ato delegado com essa norma voluntária para as empresas protegidas, e o alcance concreto da proteção depende do conteúdo dela. O limite restringe o que as normas de relato podem exigir; ele não impede que um cliente solicite dados por contrato.
 
-**Materialidade financeira:** o mercado mapeia os riscos e oportunidades ESG que podem afetar o desempenho do negócio — riscos físicos do clima, regulatórios, de reputação, de acesso a capital.
+## O que vale no Brasil hoje?
 
-O cruzamento dos dois eixos gera a **matriz de materialidade**: os temas prioritários nos quais a empresa deve agir e reportar.
+Nenhuma norma brasileira exige a dupla materialidade. Uma empresa brasileira entra, em regra, no escopo da CSRD por meio de subsidiária ou filial na União Europeia (artigo 40a da Diretiva 2013/34/UE): o grupo precisa ter faturamento na União acima de 450 milhões de euros em dois exercícios consecutivos, e a subsidiária ou a filial precisa superar 200 milhões de euros de faturamento (Diretiva (UE) 2026/470). Para a maioria das PMEs, o efeito é indireto, pelos pedidos de clientes e bancos.
 
-## Por Que PMEs Brasileiras Precisam Agir Agora
+Três referências operam em paralelo:
 
-Grandes construtoras, indústrias e empresas de serviços já recebem questionários ESG de clientes e bancos. Licitações públicas federais passam a exigir critérios de sustentabilidade. O mercado de seguros começa a precificar riscos climáticos e sociais. Estar preparado antes da exigência formal é vantagem competitiva — e reduz o custo da adequação.
+- **Regime da Comissão de Valores Mobiliários (CVM) para companhias abertas.** A Resolução CVM nº 193/2023 adotou as normas do International Sustainability Standards Board (ISSB) e do Comitê Brasileiro de Pronunciamentos de Sustentabilidade (CBPS). Em 29/05/2026, a Resolução CVM nº 244 reformou a 193: a adoção deixou de ser obrigatória e passou a ser voluntária. Quem publicar informações de sustentabilidade deve observar as normas do CBPS e do ISSB. Quem decidir não adotar apenas comunica a opção ao mercado, no modelo "pratique ou explique". Quem reportar deve fazê-lo por no mínimo três exercícios sociais consecutivos e comunicar a interrupção no exercício anterior.
+- **Materialidade financeira (ISSB e CBPS).** A norma IFRS S1 considera uma informação material quando omiti-la, distorcê-la ou obscurecê-la puder razoavelmente influenciar decisões de investidores, credores e financiadores. A norma não fixa limiares de materialidade.
+- **Materialidade de impacto (Global Reporting Initiative, GRI).** A GRI 3: Temas Materiais 2021, em vigor desde 1º/01/2023, define temas materiais como os que refletem os maiores efeitos da organização sobre a economia, o meio ambiente e as pessoas, inclusive direitos humanos. A priorização é feita por significância, com ponto de corte definido pela própria organização, e um tema não pode ficar de fora apenas por ser difícil de reportar.
 
-## Como a AGI Conduz a Análise
+No setor financeiro, a referência é a Política de Responsabilidade Social, Ambiental e Climática (PRSAC). A Resolução do Conselho Monetário Nacional (CMN) nº 4.945/2021 instituiu a PRSAC e substituiu a antiga política de responsabilidade socioambiental, e o escopo das instituições segue regras do Banco Central. Que bancos usem esse arcabouço para pedir informações a clientes é prática de mercado, não exigência de dupla materialidade.
 
-O processo parte do mapeamento das partes interessadas, levantamento de impactos e dependências, consulta às lideranças e, quando necessário, engajamento com stakeholders externos. O resultado é um relatório de materialidade auditável, integrado ao Sistema de Gestão existente (ISO 9001, 14001 ou 45001), com indicadores e plano de ação.
+## Como montar uma avaliação de dupla materialidade em uma PME?
 
-ESG não é relatório — é gestão. E gestão começa pelo mapa certo.
+Uma PME não precisa replicar o processo de um grupo europeu. Precisa de um processo rastreável, com critérios escritos e aprovados. A sequência recomendada é:
+
+1. **Partes interessadas.** Liste clientes, fornecedores e subcontratados, trabalhadores, comunidade do entorno, órgãos reguladores e financiadores. Registre por que cada grupo é relevante para o negócio.
+2. **Lista de impactos, riscos e oportunidades.** Parta de atividades reais: obras, frota, consumo de insumos, geração de resíduos, contratação de terceiros, acesso a crédito e exigências contratuais de clientes.
+3. **Critérios do eixo de impacto.** Use escala, escopo e caráter irremediável. Para impacto negativo potencial, inclua a probabilidade. Para impacto positivo real, considere escala e escopo; para impacto positivo potencial, escala, escopo e probabilidade (ESRS 1 revisado, parágrafos 40 e 41; AR 22).
+4. **Critérios do eixo financeiro.** Defina o que é influência material no desenvolvimento, na posição financeira, no desempenho, nos fluxos de caixa, no acesso a financiamento ou no custo de capital, no curto, médio ou longo prazo (ESRS 1 revisado, parágrafos 45 a 48). Considere os riscos e oportunidades que podem decorrer dos impactos, das dependências de recursos naturais, humanos e sociais e de outros fatores.
+5. **Limiares definidos e documentados.** Nenhuma das normas citadas fixa um limiar para a PME. Defina o ponto de corte de cada eixo, registre a justificativa e aplique o mesmo critério a todos os temas.
+6. **Validação pela direção.** Recomenda-se a aprovação formal da alta direção, com data e responsáveis identificados, antes de usar a lista e a priorização.
+7. **Registro.** Guarde a lista de temas, os critérios, os limiares, as evidências e a aprovação. Esse registro permite refazer a análise, responder questionários e sustentar a decisão diante de um cliente ou banco.
+
+## Qual a diferença entre os dois eixos?
+
+| Eixo | Pergunta que responde | Quem usa | Critérios |
+| --- | --- | --- | --- |
+| Materialidade de impacto | Quais efeitos a empresa causa sobre pessoas e meio ambiente, e quão graves são? | Partes interessadas, cadeia de fornecedores e referências de relato como a GRI 3 | Escala, escopo e caráter irremediável; probabilidade para impactos potenciais (ESRS 1, parágrafos 40 e 41; AR 22) |
+| Materialidade financeira | Quais riscos e oportunidades ESG podem afetar o desempenho, o fluxo de caixa, o financiamento ou o custo de capital? | Investidores, credores, financiadores e bancos | Influência material razoavelmente possível, no curto, médio ou longo prazo (IFRS S1; ESRS 1, parágrafos 45 a 48) |
+
+Um tema pode ser alto em impacto e baixo em materialidade financeira. Excluí-lo apenas porque o retorno financeiro é baixo descaracteriza a análise de impacto.
+
+## Quais são os erros mais comuns?
+
+- **Tratar a dupla materialidade como uma lista de temas ESG.** Sem critérios e limiares, não há avaliação, apenas inventário.
+- **Usar só o eixo financeiro.** Essa visão responde ao investidor e ignora os efeitos da operação sobre pessoas e território.
+- **Presumir que a CSRD se aplica à empresa brasileira.** Para fornecedores, o efeito é indireto e depende do que o cliente pede por contrato e do alcance da norma voluntária.
+- **Deixar temas de fora por serem difíceis de medir.** A GRI 3 não admite essa exclusão.
+- **Não documentar os limiares.** Sem registro, a análise não pode ser refeita nem verificada.
+- **Fechar a matriz sem validação da direção.** O documento fica sem uso na tomada de decisão.
+- **Confundir relatório com gestão.** A matriz só gera valor quando vira objetivos, controles e indicadores dentro do sistema de gestão que a empresa já tem.
+
+## Como fica uma matriz de exemplo?
+
+A Construtora Exemplo Engenharia Ltda. é uma empresa fictícia, criada apenas para ilustrar o método. Os níveis são qualitativos e não correspondem a dados de cliente real. A prioridade segue uma regra simples: alta quando ao menos um eixo é alto; média quando nenhum eixo é alto e ao menos um é médio; baixa nos demais casos.
+
+| Tema | Impacto | Financeiro | Prioridade |
+| --- | --- | --- | --- |
+| Saúde e segurança de trabalhadores e terceiros em canteiro | Alta | Média | Alta |
+| Gestão de resíduos de construção | Alta | Baixa | Alta |
+| Condições de trabalho em subcontratados | Alta | Média | Alta |
+| Riscos físicos de chuvas intensas sobre cronogramas de obra | Baixa | Alta | Alta |
+| Emissões de gases de efeito estufa da frota e do maquinário | Média | Média | Média |
+| Ética e anticorrupção em licitações | Baixa | Média | Média |
+
+A matriz mostra a lógica de cruzamento dos eixos. Uma análise real exige as etapas descritas acima, aplicadas aos dados e às partes interessadas da própria empresa.
+
+## Fontes oficiais
+
+- [Diretiva (UE) 2026/470, de 24 de fevereiro de 2026, que altera a CSRD (Jornal Oficial da União Europeia)](http://data.europa.eu/eli/dir/2026/470/oj)
+- [Regulamento Delegado (UE) 2026/1563, da Comissão, de 3 de julho de 2026, que simplifica as ESRS (Jornal Oficial da União Europeia)](http://data.europa.eu/eli/reg_del/2026/1563/oj)
+- [CVM altera a Resolução 193 para revogar a obrigatoriedade da divulgação de informações financeiras relacionadas à sustentabilidade (CVM, 29/05/2026)](https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-altera-resolucao-193-para-revogar-obrigatoriedade-da-divulgacao-de-informacoes-financeiras-relacionadas-a-sustentabilidade)
+- [IFRS S1: Requisitos Gerais para Divulgação de Informações Financeiras Relacionadas à Sustentabilidade (ISSB)](https://www.ifrs.org/content/dam/ifrs/publications/html-standards-issb/english/2026/issued/issbs1.html)
+- [GRI 3: Temas Materiais 2021 (Global Reporting Initiative)](https://www.globalreporting.org/pdf.ashx?id=12453)
+- [Voto 114/2024 do Banco Central, sobre a PRSAC e a Resolução CMN nº 4.945/2021](https://normativos.bcb.gov.br/Votos/GRC/2024114/Voto_do_GRC_114_2024.pdf)
