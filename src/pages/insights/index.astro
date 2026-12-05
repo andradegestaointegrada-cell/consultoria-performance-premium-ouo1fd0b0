@@ -6,6 +6,7 @@ import HeroPagina from '@/components/HeroPagina.astro'
 import { fundoHero } from '@/lib/fundo'
 import Reveal from '@/components/Reveal.astro'
 import { listarArtigos } from '@/lib/artigos'
+import { NewsletterSignup } from '@/components/NewsletterSignup'
 import { cn } from '@/lib/utils'
 import { mensagemWhatsApp, ORG_ID, SITE_URL } from '@/data/site'
 import blogHero from '@/assets/blog/blog-hero.webp'
@@ -160,6 +161,17 @@ const fundo = await fundoHero(blogHero)
         }
 
         {!featured && <div class="text-center py-20 text-muted-foreground">Nenhum artigo publicado ainda.</div>}
+
+        <div class="mt-20 mx-auto max-w-3xl p-8 md:p-10 rounded-2xl border border-border bg-card">
+          <h2 class="text-xl md:text-2xl font-heading font-bold text-foreground uppercase tracking-wide mb-2">
+            Receba os próximos artigos
+          </h2>
+          <p class="text-muted-foreground mb-6">
+            Newsletter quinzenal sobre sistemas de gestão, normas ISO e conformidade.
+            <a href="/newsletter" class="text-primary underline underline-offset-4 hover:text-primary/80">Saiba mais</a>
+          </p>
+          <NewsletterSignup client:visible origem="blog" id="blog-newsletter" />
+        </div>
       </div>
     </section>
   </div>
