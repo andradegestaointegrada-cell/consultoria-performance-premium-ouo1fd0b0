@@ -12,6 +12,10 @@ export const SERVICOS_DO_ARTIGO: Record<string, string[]> = {
   'o-futuro-da-qualidade': ['iso-9001', 'iso-42001'],
   'pbqp-h-geric-credito-caixa': ['pbqp-h'],
   'pit-stop-sgi-formula-1': ['sgi'],
+  'nr-01-inventario-riscos-psicossociais-passo-a-passo': ['iso-45001'],
+  'iatf-16949-matriz-csr-core-tools': ['iatf-16949'],
+  'custo-acreditacao-laboratorio-cgcre': ['iso-17025'],
+  'como-comparar-propostas-consultoria-iso': ['iso-9001', 'sgi'],
 }
 
 /** Quem assina o conteúdo: o mesmo texto da página Sobre. */
