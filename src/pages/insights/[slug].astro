@@ -10,6 +10,8 @@ import { NewsletterSignup } from '@/components/NewsletterSignup'
 import { listarArtigos, dataPorExtenso, type Artigo } from '@/lib/artigos'
 import { ALEXANDRE_ID, ORG_ID, SITE_URL } from '@/data/site'
 import { tituloPagina } from '@/lib/titulo'
+import { S_DATA } from '@/data/services'
+import { AUTOR_ARTIGO, SERVICOS_DO_ARTIGO } from '@/data/artigos-relacionados'
 
 export async function getStaticPaths() {
   const artigos = await listarArtigos()
@@ -23,6 +25,16 @@ const { artigo } = Astro.props
 const { data } = artigo
 const { Content } = await render(artigo)
 const url = `${SITE_URL}/insights/${artigo.id}`
+
+// Serviços que o artigo apoia e outros artigos do mesmo assunto (links internos).
+const servicosIds = SERVICOS_DO_ARTIGO[artigo.id] ?? []
+const servicos = servicosIds
+  .filter((id) => S_DATA[id])
+  .map((id) => ({ id, nome: S_DATA[id].t.replace(/^Consultoria /, ''), texto: S_DATA[id].d }))
+const todos = await listarArtigos()
+const leiaTambem = todos
+  .filter((a) => a.id !== artigo.id && (SERVICOS_DO_ARTIGO[a.id] ?? []).some((id) => servicosIds.includes(id)))
+  .slice(0, 2)
 
 const post = {
   '@type': 'BlogPosting',
@@ -94,6 +106,10 @@ const post = {
             </p>
           )
         }
+        <p class="text-sm md:text-base text-muted-foreground leading-relaxed">
+          Por <a href="/sobre" class="font-bold text-foreground underline underline-offset-4 hover:text-primary">Alexandre Andrade</a>,
+          {AUTOR_ARTIGO}.
+        </p>
       </div>
 
       <div class="aspect-video w-full rounded-2xl overflow-hidden mb-16 border-2 border-border">
@@ -117,6 +133,49 @@ const post = {
           <Content />
         </div>
       </Reveal>
+
+      {
+        servicos.length > 0 && (
+          <section class="mb-12 space-y-8" aria-label="Serviços relacionados">
+            <div>
+              <h2 class="text-xl md:text-2xl font-heading font-bold text-foreground uppercase tracking-wide mb-4">
+                Serviços relacionados
+              </h2>
+              <ul class="grid gap-4 sm:grid-cols-2">
+                {servicos.map((s) => (
+                  <li>
+                    <a
+                      href={`/servicos/${s.id}`}
+                      class="block h-full rounded-xl border border-border bg-card p-5 transition-colors hover:border-primary"
+                    >
+                      <span class="block font-heading font-bold text-foreground">Consultoria {s.nome}</span>
+                      <span class="mt-1 block text-sm text-muted-foreground">{s.texto}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            {
+              leiaTambem.length > 0 && (
+                <div>
+                  <h2 class="text-xl md:text-2xl font-heading font-bold text-foreground uppercase tracking-wide mb-4">
+                    Leia também
+                  </h2>
+                  <ul class="space-y-2">
+                    {leiaTambem.map((a) => (
+                      <li>
+                        <a href={`/insights/${a.id}`} class="text-primary underline underline-offset-4 hover:text-primary/80">
+                          {a.data.title}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )
+            }
+          </section>
+        )
+      }
 
       <Reveal delay={300}>
         <div
