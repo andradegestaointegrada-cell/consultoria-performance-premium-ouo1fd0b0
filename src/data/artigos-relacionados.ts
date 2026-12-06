@@ -16,6 +16,7 @@ export const SERVICOS_DO_ARTIGO: Record<string, string[]> = {
   'iatf-16949-matriz-csr-core-tools': ['iatf-16949'],
   'custo-acreditacao-laboratorio-cgcre': ['iso-17025'],
   'iso-17020-tipos-independencia-organismo-inspecao': ['iso-17020'],
+  'sassmaq-transportadora-como-se-preparar': ['sassmaq'],
   'como-comparar-propostas-consultoria-iso': ['iso-9001', 'sgi'],
 }
 
